@@ -40,6 +40,12 @@ https://github.com/llvm/llvm-project/compare/7cbf1a2591520c2491aa35339f227775f4d
 https://github.com/llvm/llvm-project/compare/3b5b5c1ec4a3095ab096dd780e84d7ab81f3d7ff...32719222d3ea71ed0b19c2cb75fa6f76713fda20.patch
 ```
 
+### df3075461eb1291c8e53c968a2ef42bb1cdc148c59c0dc204612ec777535c55f.patch
+
+```
+https://github.com/JuliaLang/llvm-project/compare/87f0227cb60147a26a1eeb4fb06e3b505e9c7261...1a56cb99f10262ed930bd3b309348987ce3e676b.patch
+```
+
 ### f3def26930832532bbcd861d41b31ae03db993bc2b3510f89ef831a30bd3e099.patch
 
 ```
